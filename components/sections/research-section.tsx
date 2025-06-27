@@ -1,0 +1,104 @@
+"use client"
+
+import { Badge } from "@/components/ui/badge"
+import { BookOpen, QuoteIcon as Citation } from "lucide-react"
+import { publications, researchAreas, metrics } from "@/data/portfolio-data"
+
+interface ResearchSectionProps {
+  expandedPubs: Set<number>
+  onTogglePublication: (index: number) => void
+}
+
+export function ResearchSection({ expandedPubs, onTogglePublication }: ResearchSectionProps) {
+  const iconMap = {
+    citations: Citation,
+    recent: Citation,
+    hindex: BookOpen,
+    i10index: BookOpen,
+  }
+
+  return (
+    <section id="research" className="min-h-screen py-20 px-4">
+      <div className="max-w-6xl mx-auto">
+        <div className="text-center mb-16">
+          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">Research</h2>
+          <p className="text-xl text-white/70 max-w-3xl mx-auto">
+            Advancing renewable energy systems through innovative control strategies and fault protection mechanisms
+          </p>
+        </div>
+
+        {/* Metrics */}
+        <div className="grid md:grid-cols-4 gap-6 mb-16">
+          {metrics.map((metric, index) => {
+            const IconComponent = iconMap[metric.key as keyof typeof iconMap]
+            return (
+              <div
+                key={index}
+                className="bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 text-center hover:bg-white/10 transition-all duration-300"
+              >
+                <IconComponent className="w-6 h-6 text-white/60 mx-auto mb-3" />
+                <div className="text-3xl font-bold text-white mb-2">{metric.value}</div>
+                <div className="text-sm text-white/60">{metric.label}</div>
+              </div>
+            )
+          })}
+        </div>
+
+        {/* Research Areas */}
+        <div className="mb-16">
+          <h3 className="text-2xl font-bold text-white mb-8 text-center">Research Areas</h3>
+          <div className="flex flex-wrap justify-center gap-3">
+            {researchAreas.map((area) => (
+              <Badge
+                key={area}
+                variant="secondary"
+                className="bg-white/10 text-white border-white/20 hover:bg-white/20 transition-colors duration-200 px-4 py-2"
+              >
+                {area}
+              </Badge>
+            ))}
+          </div>
+        </div>
+
+        {/* Publications */}
+        <div>
+          <h3 className="text-2xl font-bold text-white mb-8 text-center">Selected Publications</h3>
+          <div className="space-y-6">
+            {publications.map((pub, index) => (
+              <div
+                key={index}
+                className="bg-white/5 backdrop-blur-sm rounded-2xl border border-white/10 hover:bg-white/10 transition-all duration-300 overflow-hidden"
+              >
+                <div className="cursor-pointer p-6" onClick={() => onTogglePublication(index)}>
+                  <div className="flex justify-between items-start gap-4">
+                    <div className="flex-1">
+                      <h4 className="text-lg font-semibold text-white mb-3 leading-tight hover:text-white/80 transition-colors">
+                        {pub.title}
+                      </h4>
+                      <p className="text-sm text-white/60 mb-2">{pub.authors}</p>
+                      <p className="text-sm text-white/50">
+                        {pub.journal} • {pub.year}
+                      </p>
+                    </div>
+                    <div className="text-right flex flex-col items-end gap-2">
+                      <div>
+                        <div className="text-2xl font-bold text-white">{pub.citations}</div>
+                        <div className="text-xs text-white/50">citations</div>
+                      </div>
+                      <div className="text-xs text-white/50">{expandedPubs.has(index) ? "▼ Hide" : "▶ Details"}</div>
+                    </div>
+                  </div>
+                </div>
+                {expandedPubs.has(index) && (
+                  <div className="px-6 pb-6 border-t border-white/10">
+                    <p className="text-sm text-white/70 leading-relaxed mt-4">{pub.description}</p>
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
