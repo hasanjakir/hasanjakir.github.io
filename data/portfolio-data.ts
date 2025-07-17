@@ -151,3 +151,76 @@ export const publications = [
     link: "https://doi.org/10.1109/IC4ME247184.2019.9036554"
   }
 ];
+
+/* -------------------------------------------------------------------------- */
+/*  OTHER EXPORTS (unchanged)                                                 */
+/* -------------------------------------------------------------------------- */
+
+/* … researchAreas, education, metrics, accomplishments, navigationItems,
+   socialLinks remain exactly as in your previous version … */
+
+
+/* -------------------------------------------------------------------------- */
+/*  OTHER EXPORTS (unchanged)                                                 */
+/* -------------------------------------------------------------------------- */
+
+export const researchAreas = [
+  "Renewable Energy Systems",
+  "Fault Ride Through Capability",
+  "Nonlinear Controller Design",
+  "Wind Farm Technology",
+  "Power System Protection",
+  "DFIG-based Systems",
+];
+
+export const education = [
+  {
+    degree: "B.Sc. in Electrical and Electronic Engineering",
+    institution: "Rajshahi University of Engineering & Technology",
+    year: "January 2015 - September 2019",
+    description: "Foundation in electrical and electronic engineering principles",
+  },
+];
+
+export const metrics = [
+  { value: "225", label: "Total Citations", key: "citations" },
+  { value: "223", label: "Since 2020", key: "recent" },
+  { value: "9", label: "h-index", key: "hindex" },
+  { value: "9", label: "i10-index", key: "i10index" },
+];
+
+export const accomplishments = [
+  {
+    title: "Publications",
+    description:
+      "Published multiple high-impact research papers in IEEE journals and international conferences on renewable energy systems.",
+    icon: "book",
+  },
+  {
+    title: "Citations",
+    description:
+      "Research work has been cited over 225 times by international researchers, demonstrating significant impact in the field.",
+    icon: "citation",
+  },
+  {
+    title: "Academic Excellence",
+    description:
+      "Completed Ph.D. with distinction, contributing novel solutions to power system stability and renewable energy integration.",
+    icon: "graduation",
+  },
+];
+
+export const navigationItems = [
+  { id: "overview", label: "OVERVIEW" },
+  { id: "research", label: "RESEARCH" },
+  { id: "education", label: "EDUCATION" },
+  { id: "accomplishments", label: "ACCOMPLISHMENTS" },
+  { id: "contact", label: "CONTACT" },
+];
+
+export const socialLinks = [
+  { name: "ResearchGate", href: "#", icon: "rg" },
+  { name: "LinkedIn", href: "#", icon: "linkedin" },
+  { name: "Facebook", href: "#", icon: "facebook" },
+  { name: "GitHub", href: "#", icon: "github" },
+];
