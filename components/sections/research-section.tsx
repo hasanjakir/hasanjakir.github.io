@@ -3,6 +3,7 @@
 import { Badge } from "@/components/ui/badge"
 import { BookOpen, QuoteIcon as Citation } from "lucide-react"
 import { publications, researchAreas, metrics } from "@/data/portfolio-data"
+import Link from "next/link"
 
 interface ResearchSectionProps {
   expandedPubs: Set<number>
@@ -20,11 +21,20 @@ export function ResearchSection({ expandedPubs, onTogglePublication }: ResearchS
   return (
     <section id="research" className="min-h-screen py-20 px-4">
       <div className="max-w-6xl mx-auto">
+        {/* Header */}
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">Research</h2>
-          <p className="text-xl text-white/70 max-w-3xl mx-auto">
-            Advancing renewable energy systems through innovative control strategies and fault protection mechanisms
+          <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Research</h2>
+          <p className="text-lg text-white/70 max-w-3xl mx-auto italic">
+            “Exploring energy systems with fault-tolerant control and intelligent design.”
           </p>
+        </div>
+
+        {/* Summary */}
+        <div className="text-white/80 text-center max-w-3xl mx-auto mb-12 text-md md:text-lg leading-relaxed">
+          My research primarily focuses on the design of nonlinear control systems for renewable energy integration,
+          especially wind energy, emphasizing fault ride-through capabilities, stability control, and real-time system
+          modeling. I strive to bridge theoretical advancements with practical implementations for sustainable solutions.
+          {/* Later: replace with dynamic fetch from Scholar */}
         </div>
 
         {/* Metrics */}
@@ -46,7 +56,7 @@ export function ResearchSection({ expandedPubs, onTogglePublication }: ResearchS
 
         {/* Research Areas */}
         <div className="mb-16">
-          <h3 className="text-2xl font-bold text-white mb-8 text-center">Research Areas</h3>
+          <h3 className="text-2xl font-bold text-white mb-8 text-center">Research Interests</h3>
           <div className="flex flex-wrap justify-center gap-3">
             {researchAreas.map((area) => (
               <Badge
@@ -60,11 +70,11 @@ export function ResearchSection({ expandedPubs, onTogglePublication }: ResearchS
           </div>
         </div>
 
-        {/* Publications */}
+        {/* Latest Publications */}
         <div>
-          <h3 className="text-2xl font-bold text-white mb-8 text-center">Selected Publications</h3>
+          <h3 className="text-2xl font-bold text-white mb-8 text-center">Latest Publications</h3>
           <div className="space-y-6">
-            {publications.map((pub, index) => (
+            {publications.slice(0, 3).map((pub, index) => (
               <div
                 key={index}
                 className="bg-white/5 backdrop-blur-sm rounded-2xl border border-white/10 hover:bg-white/10 transition-all duration-300 overflow-hidden"
@@ -72,10 +82,10 @@ export function ResearchSection({ expandedPubs, onTogglePublication }: ResearchS
                 <div className="cursor-pointer p-6" onClick={() => onTogglePublication(index)}>
                   <div className="flex justify-between items-start gap-4">
                     <div className="flex-1">
-                      <h4 className="text-lg font-semibold text-white mb-3 leading-tight hover:text-white/80 transition-colors">
+                      <h4 className="text-lg font-semibold text-white mb-2 leading-tight hover:text-white/80 transition-colors">
                         {pub.title}
                       </h4>
-                      <p className="text-sm text-white/60 mb-2">{pub.authors}</p>
+                      <p className="text-sm text-white/60 mb-1">{pub.authors}</p>
                       <p className="text-sm text-white/50">
                         {pub.journal} • {pub.year}
                       </p>
@@ -85,7 +95,9 @@ export function ResearchSection({ expandedPubs, onTogglePublication }: ResearchS
                         <div className="text-2xl font-bold text-white">{pub.citations}</div>
                         <div className="text-xs text-white/50">citations</div>
                       </div>
-                      <div className="text-xs text-white/50">{expandedPubs.has(index) ? "▼ Hide" : "▶ Details"}</div>
+                      <div className="text-xs text-white/50">
+                        {expandedPubs.has(index) ? "▼ Hide" : "▶ Details"}
+                      </div>
                     </div>
                   </div>
                 </div>
@@ -96,6 +108,17 @@ export function ResearchSection({ expandedPubs, onTogglePublication }: ResearchS
                 )}
               </div>
             ))}
+          </div>
+
+          {/* See All Button */}
+          <div className="text-center mt-10">
+            <Link
+              href="/publications"
+              className="inline-block px-6 py-3 border border-white/20 text-white/80 hover:bg-white/10 transition rounded-lg"
+            >
+              See All Publications →
+            </Link>
+
           </div>
         </div>
       </div>

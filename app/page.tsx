@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import { Navigation } from "@/components/navigation"
 import { SocialLinks } from "@/components/social-links"
 import { HeroSection } from "@/components/sections/hero-section"
@@ -12,6 +12,13 @@ import { ContactSection } from "@/components/sections/contact-section"
 export default function Portfolio() {
   const [expandedPubs, setExpandedPubs] = useState<Set<number>>(new Set())
   const [activeSection, setActiveSection] = useState("overview")
+
+  // 👇 Prevent hydration error by delaying render until mounted
+  const [isMounted, setIsMounted] = useState(false)
+  useEffect(() => {
+    setIsMounted(true)
+  }, [])
+  if (!isMounted) return null
 
   const togglePublication = (index: number) => {
     const newExpanded = new Set(expandedPubs)
@@ -35,12 +42,13 @@ export default function Portfolio() {
     <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-800 to-amber-900">
       <HeroSection onScrollToSection={scrollToSection} />
 
-      <ResearchSection expandedPubs={expandedPubs} onTogglePublication={togglePublication} />
+      <ResearchSection
+        expandedPubs={expandedPubs}
+        onTogglePublication={togglePublication}
+      />
 
       <EducationSection />
-
       <AccomplishmentsSection />
-
       <ContactSection />
 
       {/* Footer */}
@@ -50,7 +58,10 @@ export default function Portfolio() {
         </div>
       </footer>
 
-      <Navigation activeSection={activeSection} onSectionClick={scrollToSection} />
+      <Navigation
+        activeSection={activeSection}
+        onSectionClick={scrollToSection}
+      />
       <SocialLinks />
     </div>
   )
