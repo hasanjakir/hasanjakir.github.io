@@ -2,7 +2,7 @@ export const publications = [
   {
     type: "journal",
     title: "Transient performance improvement of DFIG‐based wind farm by H‐bridge fault current limiter",
-    authors: 'Md. Arafat Hossain, <span class="text-rose-400 underline underline-offset-4 decoration-rose-400 font-semibold">Jakir Hasan</span>, Arghya Das Upadhay, Md. Yah-Ya Ul Haque, Md. Rashidul Islam',
+    authors: 'Md. Arafat Hossain, Jakir Hasan, Arghya Das Upadhay, Md. Yah-Ya Ul Haque, Md. Rashidul Islam',
     journal: "Applied Research, Volume 3, Issue 3",
     year: "2024",
     citations: 0,
@@ -179,14 +179,17 @@ export const education = [
     institution: "Rajshahi University of Engineering & Technology",
     year: "January 2015 - September 2019",
     description: "Foundation in electrical and electronic engineering principles",
+    thesis: true,
+    thesisLink: "https://yourdomain.com/thesis-wind.pdf",
+    logo: "ruet-logo.png"
   },
 ];
 
 export const metrics = [
-  { value: "225", label: "Total Citations", key: "citations" },
-  { value: "223", label: "Since 2020", key: "recent" },
-  { value: "9", label: "h-index", key: "hindex" },
-  { value: "9", label: "i10-index", key: "i10index" },
+  { value: "246", label: "Total Citations", key: "citations" },
+  { value: "244", label: "Since 2020", key: "recent" },
+  { value: "10", label: "h-index", key: "hindex" },
+  { value: "10", label: "i10-index", key: "i10index" },
 ];
 
 export const accomplishments = [
@@ -219,8 +222,9 @@ export const navigationItems = [
 ];
 
 export const socialLinks = [
-  { name: "ResearchGate", href: "#", icon: "rg" },
-  { name: "LinkedIn", href: "#", icon: "linkedin" },
-  { name: "Facebook", href: "#", icon: "facebook" },
-  { name: "GitHub", href: "#", icon: "github" },
+  { name: "GoogleScholar", href: "https://scholar.google.com/citations?user=5R9jesAAAAAJ&hl=en", icon: "scholar" },
+  { name: "ResearchGate", href: "https://www.researchgate.net/profile/Jakir-Hasan", icon: "rg" },
+  { name: "LinkedIn", href: "https://www.linkedin.com/in/hasanjakir", icon: "linkedin" },
+  { name: "Facebook", href: "https://facebook.com/ShyPsy", icon: "facebook" },
+  { name: "GitHub", href: "https://github.com/hasanjakir", icon: "github" },
 ];

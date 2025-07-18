@@ -4,6 +4,8 @@ import { Badge } from "@/components/ui/badge"
 import { BookOpen, QuoteIcon as Citation } from "lucide-react"
 import { publications, researchAreas, metrics } from "@/data/portfolio-data"
 import Link from "next/link"
+import { CountUpText } from "@/components/ui/count-up-text"
+
 
 interface ResearchSectionProps {
   expandedPubs: Set<number>
@@ -47,7 +49,7 @@ export function ResearchSection({ expandedPubs, onTogglePublication }: ResearchS
                 className="bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10 text-center hover:bg-white/10 transition-all duration-300"
               >
                 <IconComponent className="w-6 h-6 text-white/60 mx-auto mb-3" />
-                <div className="text-3xl font-bold text-white mb-2">{metric.value}</div>
+                <CountUpText targetNumber={metric.value} className="text-3xl font-bold text-white mb-2" />
                 <div className="text-sm text-white/60">{metric.label}</div>
               </div>
             )
@@ -103,7 +105,7 @@ export function ResearchSection({ expandedPubs, onTogglePublication }: ResearchS
                 </div>
                 {expandedPubs.has(index) && (
                   <div className="px-6 pb-6 border-t border-white/10">
-                    <p className="text-sm text-white/70 leading-relaxed mt-4">{pub.description}</p>
+                    <p className="text-sm text-white/70 leading-relaxed mt-4">{pub.abstract}</p>
                   </div>
                 )}
               </div>

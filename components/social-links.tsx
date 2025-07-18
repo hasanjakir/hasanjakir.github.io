@@ -7,6 +7,9 @@ const iconMap = {
   rg: () => (
     <div className="w-5 h-5 bg-white rounded-sm flex items-center justify-center text-xs font-bold text-black">RG</div>
   ),
+  scholar: () => (
+    <div className="w-5 h-5 bg-white rounded-sm flex items-center justify-center text-xs font-bold text-black">GS</div>
+  ),
   linkedin: () => <Linkedin className="w-5 h-5 text-white" />,
   facebook: () => <Facebook className="w-5 h-5 text-white" />,
   github: () => <Github className="w-5 h-5 text-white" />,

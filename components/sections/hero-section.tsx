@@ -10,7 +10,7 @@ export function HeroSection({ onScrollToSection }: HeroSectionProps) {
   return (
     <section
       id="overview"
-      className="relative h-screen w-full bg-cover bg-center bg-no-repeat flex items-center justify-center"
+      className="relative h-screen w-full bg-cover bg-center bg-no-repeat flex items-start justify-center pt-24"
       style={{
         backgroundImage: `linear-gradient(to bottom, rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('/my-photo.jpg')`, // Place your B/W photo in /public
       }}

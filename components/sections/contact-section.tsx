@@ -7,10 +7,10 @@ import { socialLinks } from "@/data/portfolio-data"
 export function ContactSection() {
   const iconMap = {
     rg: () => (
-      <div className="w-6 h-6 bg-white rounded-sm flex items-center justify-center text-xs font-bold text-black">
-        RG
-      </div>
-    ),
+      <div className="w-6 h-6 bg-white rounded-sm flex items-center justify-center text-xs font-bold text-black">RG</div>),
+    scholar: () => (
+    <div className="w-5 h-5 bg-white rounded-sm flex items-center justify-center text-xs font-bold text-black">GS</div>
+  ),
     linkedin: () => <Linkedin className="w-6 h-6 text-white" />,
     facebook: () => <Facebook className="w-6 h-6 text-white" />,
     github: () => <Github className="w-6 h-6 text-white" />,
