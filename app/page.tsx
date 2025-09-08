@@ -6,6 +6,7 @@ import { SocialLinks } from "@/components/social-links"
 import { HeroSection } from "@/components/sections/hero-section"
 import { ResearchSection } from "@/components/sections/research-section"
 import { EducationSection } from "@/components/sections/education-section"
+import { WorkSection } from "@/components/sections/work-section"
 import { AccomplishmentsSection } from "@/components/sections/accomplishments-section"
 import { ContactSection } from "@/components/sections/contact-section"
 
@@ -48,6 +49,7 @@ export default function Portfolio() {
       />
 
       <EducationSection />
+      <WorkSection />
       <AccomplishmentsSection />
       <ContactSection />
 

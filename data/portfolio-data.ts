@@ -1,6 +1,39 @@
 export const publications = [
   {
     type: "journal",
+    title: "A capacitive bridge-type superconducting fault current limiter to improve the transient performance of DFIG/PV/SG-based hybrid power system",
+    authors: "Jakir Hasan, Md. Rashidul Islam, Md. Rabiul Islam, Abbas Z. Kouzani, M. A. Parvez Mahmud",
+    journal: "IEEE Transactions on Applied Superconductivity, Vol. 31, No. 8",
+    year: "2021",
+    citations: 0,
+    abstract: "This paper proposes a capacitive bridge-type superconducting fault current limiter (CB-SFCL) to address the most concerning issue with the grid connected hybrid power system by improving the transient performance. The hybrid system incorporates a doubly fed induction generator (DFIG) based wind farm, a solar photovoltaic (PV) system and a synchronous generator (SG) based power system. The CB-SFCL incorporates a high temperature superconductor (HTS) along with a power capacitor to provide adequate reactive power support before and after the fault. The capacitor is kept inactive during normal operation by a control circuit to ensure seamless operation. During fault, the capacitor gets connected in series with the HTS and suppress the fault current. The performance of the CB-SFCL is investigated by proper graphical and mathematical analyses and conclusions are obtained by comparing them with that of the conventional bridge-type superconducting fault current limiter (BSFCL) and the capacitive bridge-type fault current limiter (CBFCL). The analyses support the theoretical superiority of the CB-SFCL over the BSFCL and the CBFCL by a satisfying margin.",
+    link: "https://doi.org/10.1109/TASC.2021.3094422"
+  },
+
+  {
+  type: "journal",
+  title: "Performance improvement of DFIG-based wind farms using NARMA-L2 controlled bridge-type flux coupling non-superconducting fault current limiter",
+  authors: "Md. Rashidul Islam, Jakir Hasan, Md. Mahmudul Hasan, Md. Najmul Huda, Mohammad Ashraf Hossain Sadi, Ahmed AbuHussein",
+  journal: "IET Generation, Transmission & Distribution, Vol. 14, No. 26",
+  year: "2020",
+  citations: 0,
+  abstract: "Doubly-fed induction generators (DFIGs) have drawn prominent interest in the field of wind power generation, but they are vulnerable to grid faults. Grid codes mandate DFIGs to employ a sort of fault ride-through (FRT) technique during faults. Fault current limiters (FCLs) always help to augment the FRT capability of DFIGs and a non-linear controller boosts their performances. In this study, a non-linear auto-regressive moving average-L2 (NARMA-L2) controller-based bridge-type flux coupling non-superconducting FCL (BFC-NSFCL) is proposed to enhance the FRT capability of the wind farm. The authors analysed the performance of the proposed NARMA-L2-based BFC-NSFCL (NL2-BFC-NSFCL) against that of the conventionally used series dynamic braking resistor (SDBR), bridge-type FCL (BFCL), and proportional–integral (PI) controller-based BFC-NSFCL (PI-BFC-NSFCL). They tested the performance of the NL2-BFC-NSFCL through multiple temporary and permanent fault scenarios and carried out the mathematical and graphical analysis in MATLAB/Simulink platform. They found that the proposed NL2-BFC-NSFCL's performance surpasses the performances of the SDBR, the BFCL, and the PI-BFC-NSFCL. Moreover, the NL2-BFC-NSFCL has faster system recovery capability after the occurrence of any fault than other competitors.",
+  link: "https://doi.org/10.1049/iet-gtd.2019.1917"
+  },
+
+  {
+  type: "journal",
+  title: "Double integral sliding mode controller based bridge-type flux-coupling non-superconducting fault current limiter to protect DFIG-based multi-machine power system under transient-state",
+  authors: "Md. Rashidul Islam, Md Arafat Hossain, Jakir Hasan, Tushar Kanti Roy, Mohammad Ashraf Hossain Sadi",
+  journal: "International Journal of Electrical Power & Energy Systems, Vol. 142, Part A",
+  year: "2022",
+  citations: 0,
+  abstract: "This paper proposes a double-integral sliding mode controller (DISMC) based bridge-type flux-coupling non-superconducting fault current limiter (BFC-NSFCL) to enhance the fault ride-through (FRT) capability of a DFIG-based wind farm connected to a multi-machine power system. At first, a complete modeling of the BFC-NSFCL is derived to understand its behavior during the normal and fault period more accurately. Then, the DISMC is designed based on that dynamic model obeying the double-integral theory, along with the single-integral sliding mode controller (SISMC) and non-integral sliding mode controller (NISMC) for comparison purpose. Finally, the performance of the DISMC in controlling the BFC-NSFCL has been analyzed and verified by comparing with that of the SISMC and the NISMC. The DISMC removes the chattering problems induced by the traditional SMCs and improves the transient performance by reducing the overshoot and steady-state error by implementing double-integral action. All the graphical and mathematical analyzes favor the DISMC based BFC-NSFCL under symmetrical and unsymmetrical fault (both temporary and permanent) scenarios.",
+  link: "https://doi.org/10.1016/j.ijepes.2022.108271"
+  },  
+
+  {
+    type: "journal",
     title: "Transient performance improvement of DFIG‐based wind farm by H‐bridge fault current limiter",
     authors: 'Md. Arafat Hossain, Jakir Hasan, Arghya Das Upadhay, Md. Yah-Ya Ul Haque, Md. Rashidul Islam',
     journal: "Applied Research, Volume 3, Issue 3",
@@ -39,16 +72,7 @@ export const publications = [
     abstract: "A nonlinear backstepping control scheme is proposed in this work for a bridge type fault current limiter (BFCL) in a hybrid power system for enhancing its transient performance. The hybrid power system has the provision to supply AC loads connected to the main grid and local DC loads. The DC-side of that system is coupled with AC-side through a bidirectional converter having power exchange capability between both AC- and DC-sides. The AC-side is coupled with the main grid through transmission lines and the BFCL is placed on the transmission line, where the faults are considered, as the transmission line is the most vulnerable point. The dynamical model of the BFCL is used to design the nonlinear backstepping controller (BSC) where the control input is derived in a way that it can ensure as well as enhance the transient performance of that hybrid power system. Lyapunov stability theory is used to theoretically demonstrate the stability of the BFCL using the proposed BSC. Theoretical findings guarantee the system stability, and simulation studies clearly indicate the superiority of the proposed BSC based BFCL (BSC-BFCL), both graphically and numerically over an existing nonlinear sliding mode controller (SMC) for the BFCL (SMC-BFCL), for symmetrical and unsymmetrical fault scenarios (both temporary and permanent type). In addition, percentage overshoot and settling time analyses suggest the lesser deviation of system responses during transients from their ideal values and quicker stability, respectively. Moreover, the astonishing total harmonic distortion (THD) values with the proposed technique signify the excellency over its competitors in every aspect.",
     link: "https://doi.org/10.1002/2050-7038.13097"
   },
-  {
-    type: "journal",
-    title: "A capacitive bridge-type superconducting fault current limiter to improve the transient performance of DFIG/PV/SG-based hybrid power system",
-    authors: "Jakir Hasan, Md. Rashidul Islam, Md. Rabiul Islam, Abbas Z. Kouzani, M. A. Parvez Mahmud",
-    journal: "IEEE Transactions on Applied Superconductivity, Vol. 31, No. 8",
-    year: "2021",
-    citations: 0,
-    abstract: "This paper proposes a capacitive bridge-type superconducting fault current limiter (CB-SFCL) to address the most concerning issue with the grid connected hybrid power system by improving the transient performance. The hybrid system incorporates a doubly fed induction generator (DFIG) based wind farm, a solar photovoltaic (PV) system and a synchronous generator (SG) based power system. The CB-SFCL incorporates a high temperature superconductor (HTS) along with a power capacitor to provide adequate reactive power support before and after the fault. The capacitor is kept inactive during normal operation by a control circuit to ensure seamless operation. During fault, the capacitor gets connected in series with the HTS and suppress the fault current. The performance of the CB-SFCL is investigated by proper graphical and mathematical analyses and conclusions are obtained by comparing them with that of the conventional bridge-type superconducting fault current limiter (BSFCL) and the capacitive bridge-type fault current limiter (CBFCL). The analyses support the theoretical superiority of the CB-SFCL over the BSFCL and the CBFCL by a satisfying margin.",
-    link: "https://doi.org/10.1109/TASC.2021.3094422"
-  },
+
   {
     type: "journal",
     title: "Transient performance augmentation of DFIG based wind farms by nonlinear control of flux-coupling-type superconducting fault current limiter",
@@ -69,16 +93,7 @@ export const publications = [
     abstract: "This paper demonstrates the design of robust proportional resonant (PR) controller using negative imaginary (NI) theorem for voltage control of three-phase islanded microgrid (MG) application. While operating MG as the islanded mode, different types of random and unknown load dynamics affect the MG. These loads eventually deteriorate the proper execution of MG-inducing disturbances in voltage and current. Therefore, to improve the performance of the three-phase MG, a simple, second-order controller is designed with the combination of NI theory and PR (NI–PR) controller. This controller is capable of providing higher level of damping as well as excellent stability properties. The stability and effectiveness of this controller are examined through imposing uncertainties, in terms of several load dynamics as well as different fault conditions. The comparison with respect to linear quadratic regulator and model predictive controller also ascertains the robustness of the designed controller. The NI–PR controller and the system are simulated in MATLAB/SIMULINK platform.",
     link: "https://doi.org/10.1007/s40313-020-00631-7"
   },
-  {
-  type: "journal",
-  title: "Performance improvement of DFIG-based wind farms using NARMA-L2 controlled bridge-type flux coupling non-superconducting fault current limiter",
-  authors: "Md. Rashidul Islam, Jakir Hasan, Md. Mahmudul Hasan, Md. Najmul Huda, Mohammad Ashraf Hossain Sadi, Ahmed AbuHussein",
-  journal: "IET Generation, Transmission & Distribution, Vol. 14, No. 26",
-  year: "2020",
-  citations: 0,
-  abstract: "Doubly-fed induction generators (DFIGs) have drawn prominent interest in the field of wind power generation, but they are vulnerable to grid faults. Grid codes mandate DFIGs to employ a sort of fault ride-through (FRT) technique during faults. Fault current limiters (FCLs) always help to augment the FRT capability of DFIGs and a non-linear controller boosts their performances. In this study, a non-linear auto-regressive moving average-L2 (NARMA-L2) controller-based bridge-type flux coupling non-superconducting FCL (BFC-NSFCL) is proposed to enhance the FRT capability of the wind farm. The authors analysed the performance of the proposed NARMA-L2-based BFC-NSFCL (NL2-BFC-NSFCL) against that of the conventionally used series dynamic braking resistor (SDBR), bridge-type FCL (BFCL), and proportional–integral (PI) controller-based BFC-NSFCL (PI-BFC-NSFCL). They tested the performance of the NL2-BFC-NSFCL through multiple temporary and permanent fault scenarios and carried out the mathematical and graphical analysis in MATLAB/Simulink platform. They found that the proposed NL2-BFC-NSFCL's performance surpasses the performances of the SDBR, the BFCL, and the PI-BFC-NSFCL. Moreover, the NL2-BFC-NSFCL has faster system recovery capability after the occurrence of any fault than other competitors.",
-  link: "https://doi.org/10.1049/iet-gtd.2019.1917"
-},
+
 {
   type: "journal",
   title: "Neuro fuzzy logic controlled parallel resonance type fault current limiter to improve the fault ride through capability of DFIG based wind farm",
@@ -152,25 +167,11 @@ export const publications = [
   }
 ];
 
-/* -------------------------------------------------------------------------- */
-/*  OTHER EXPORTS (unchanged)                                                 */
-/* -------------------------------------------------------------------------- */
-
-/* … researchAreas, education, metrics, accomplishments, navigationItems,
-   socialLinks remain exactly as in your previous version … */
-
-
-/* -------------------------------------------------------------------------- */
-/*  OTHER EXPORTS (unchanged)                                                 */
-/* -------------------------------------------------------------------------- */
-
 export const researchAreas = [
-  "Renewable Energy Systems",
-  "Fault Ride Through Capability",
-  "Nonlinear Controller Design",
-  "Wind Farm Technology",
-  "Power System Protection",
-  "DFIG-based Systems",
+  "Power Systems Transient Stability",
+  "Power Electronics",
+  "Electric Machine Design",
+  "Motor Drive Systems",
 ];
 
 export const education = [
@@ -178,16 +179,26 @@ export const education = [
     degree: "B.Sc. in Electrical and Electronic Engineering",
     institution: "Rajshahi University of Engineering & Technology",
     year: "January 2015 - September 2019",
-    description: "Foundation in electrical and electronic engineering principles",
+    description: "Completed 160 credits with a CGPA of 3.62/4.00 (14th in the class)",
     thesis: true,
     thesisLink: "https://yourdomain.com/thesis-wind.pdf",
     logo: "ruet-logo.png"
   },
 ];
 
+export const work = [
+  {
+    designation: "Research and Innovation Engineer",
+    industry: "Walton Hi-Tech Industries PLC.",
+    year: "August 2021 - Present",
+    description: "Worked as RnI Professional",
+    logo: "walton-logo.png"
+  },
+];
+
 export const metrics = [
-  { value: "246", label: "Total Citations", key: "citations" },
-  { value: "244", label: "Since 2020", key: "recent" },
+  { value: "252", label: "Total Citations", key: "citations" },
+  { value: "249", label: "Since 2020", key: "recent" },
   { value: "10", label: "h-index", key: "hindex" },
   { value: "10", label: "i10-index", key: "i10index" },
 ];
@@ -213,10 +224,28 @@ export const accomplishments = [
   },
 ];
 
+export const projects = [
+  {
+    title: "Project Alpha",
+    description: "Developed a web application for task management using React and a Node.js backend.",
+    technologies: ["React", "Node.js", "Express", "MongoDB"],
+    //link: "https://www.example.com/project-alpha",
+    //image: "/images/project-alpha.png",
+  },
+  {
+    title: "Project Beta",
+    description: "Created a mobile app for fitness tracking with a focus on user-friendly UI.",
+    technologies: ["React Native", "Firebase", "Redux"],
+    //link: "https://www.example.com/project-beta",
+    //image: "/images/project-beta.png",
+  },
+];
+
 export const navigationItems = [
   { id: "overview", label: "OVERVIEW" },
   { id: "research", label: "RESEARCH" },
   { id: "education", label: "EDUCATION" },
+  { id: "work", label: "WORK" },
   { id: "accomplishments", label: "ACCOMPLISHMENTS" },
   { id: "contact", label: "CONTACT" },
 ];

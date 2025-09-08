@@ -26,7 +26,7 @@ export default function PublicationsPage() {
     <div className="relative z-10">
       <h1 className="text-4xl md:text-5xl font-bold mb-4">My Research Publications</h1>
       <p className="text-white/60 text-lg max-w-2xl mx-auto">
-        A curated list of my peer-reviewed journal and conference papers in the field of electrical power systems and control.
+        A curated list of my peer-reviewed journal and conference papers in the field of electrical power systems.
       </p>
     </div>
   </section>

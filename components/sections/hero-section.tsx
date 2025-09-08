@@ -20,14 +20,13 @@ export function HeroSection({ onScrollToSection }: HeroSectionProps) {
           I’m Jakir Hasan
         </h1>
 
-        <p className="text-xl md:text-2xl italic text-white/80">
-          “Turning complexity into clarity through research.”
+        <p className="text-xl md:text-2xl text-white/80">
+          Engineer | Researcher | Bookworm | Tech Enthusiast
         </p>
 
-        <p className="text-lg md:text-xl text-white/70 leading-relaxed">
+        <p className="text-lg md:text-xl italic text-white/70 leading-relaxed">
           A graduate in Electrical and Electronic Engineering, with a research
-          focus on renewable energy systems, fault ride-through capability,
-          and nonlinear controller design for wind farm applications.
+          focus on power systems, electric machine and power electronics.
         </p>
       </div>
 

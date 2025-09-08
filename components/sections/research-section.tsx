@@ -27,15 +27,13 @@ export function ResearchSection({ expandedPubs, onTogglePublication }: ResearchS
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Research</h2>
           <p className="text-lg text-white/70 max-w-3xl mx-auto italic">
-            “Exploring energy systems with fault-tolerant control and intelligent design.”
+            “Advancing Power Grid Resilience through Intelligent and Hardware-Based Control.”
           </p>
         </div>
 
         {/* Summary */}
         <div className="text-white/80 text-center max-w-3xl mx-auto mb-12 text-md md:text-lg leading-relaxed">
-          My research primarily focuses on the design of nonlinear control systems for renewable energy integration,
-          especially wind energy, emphasizing fault ride-through capabilities, stability control, and real-time system
-          modeling. I strive to bridge theoretical advancements with practical implementations for sustainable solutions.
+          My research focuses on designing and implementing hardware-based and intelligent controller-based solutions to enhance the stability of electrical power systems. Using MATLAB/Simulink, advanced fault current limiters (FCLs) were developed and coordinated with nonlinear, adaptive, and hybrid control schemes. The research successfully demonstrated improved transient response, fault ride-through (FRT) capability, and reduced harmonic distortion, outperforming traditional methods. The findings have been documented in over 16 peer-reviewed publications and presented at international conferences.
           {/* Later: replace with dynamic fetch from Scholar */}
         </div>
 
@@ -56,6 +54,7 @@ export function ResearchSection({ expandedPubs, onTogglePublication }: ResearchS
           })}
         </div>
 
+
         {/* Research Areas */}
         <div className="mb-16">
           <h3 className="text-2xl font-bold text-white mb-8 text-center">Research Interests</h3>
@@ -72,9 +71,9 @@ export function ResearchSection({ expandedPubs, onTogglePublication }: ResearchS
           </div>
         </div>
 
-        {/* Latest Publications */}
+        {/* Selected Publications */}
         <div>
-          <h3 className="text-2xl font-bold text-white mb-8 text-center">Latest Publications</h3>
+          <h3 className="text-2xl font-bold text-white mb-8 text-center">Selected Publications</h3>
           <div className="space-y-6">
             {publications.slice(0, 3).map((pub, index) => (
               <div
