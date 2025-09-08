@@ -93,10 +93,17 @@ export function ResearchSection({ expandedPubs, onTogglePublication }: ResearchS
                     </div>
                     <div className="text-right flex flex-col items-end gap-2">
                       <div>
-                        <div className="text-2xl font-bold text-white">{pub.citations}</div>
-                        <div className="text-xs text-white/50">citations</div>
+                        <div className="flex flex-col items-end gap-2 text-right">
+                          {pub.logo && (
+                            <img
+                            src={pub.logo}
+                            alt={`${pub.logo} logo`}
+                            className="w-12.5 h-10 object-contain mt-1"
+                            />
+                          )}
+                </div>
                       </div>
-                      <div className="text-xs text-white/50">
+                      <div className="text-s text-white/50">
                         {expandedPubs.has(index) ? "▼ Hide" : "▶ Details"}
                       </div>
                     </div>

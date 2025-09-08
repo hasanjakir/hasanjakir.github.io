@@ -5,7 +5,7 @@ export const publications = [
     authors: "Jakir Hasan, Md. Rashidul Islam, Md. Rabiul Islam, Abbas Z. Kouzani, M. A. Parvez Mahmud",
     journal: "IEEE Transactions on Applied Superconductivity, Vol. 31, No. 8",
     year: "2021",
-    citations: 0,
+    logo: "ieee-logo.png",
     abstract: "This paper proposes a capacitive bridge-type superconducting fault current limiter (CB-SFCL) to address the most concerning issue with the grid connected hybrid power system by improving the transient performance. The hybrid system incorporates a doubly fed induction generator (DFIG) based wind farm, a solar photovoltaic (PV) system and a synchronous generator (SG) based power system. The CB-SFCL incorporates a high temperature superconductor (HTS) along with a power capacitor to provide adequate reactive power support before and after the fault. The capacitor is kept inactive during normal operation by a control circuit to ensure seamless operation. During fault, the capacitor gets connected in series with the HTS and suppress the fault current. The performance of the CB-SFCL is investigated by proper graphical and mathematical analyses and conclusions are obtained by comparing them with that of the conventional bridge-type superconducting fault current limiter (BSFCL) and the capacitive bridge-type fault current limiter (CBFCL). The analyses support the theoretical superiority of the CB-SFCL over the BSFCL and the CBFCL by a satisfying margin.",
     link: "https://doi.org/10.1109/TASC.2021.3094422"
   },
@@ -16,7 +16,7 @@ export const publications = [
   authors: "Md. Rashidul Islam, Jakir Hasan, Md. Mahmudul Hasan, Md. Najmul Huda, Mohammad Ashraf Hossain Sadi, Ahmed AbuHussein",
   journal: "IET Generation, Transmission & Distribution, Vol. 14, No. 26",
   year: "2020",
-  citations: 0,
+  logo: "iet-logo.png",
   abstract: "Doubly-fed induction generators (DFIGs) have drawn prominent interest in the field of wind power generation, but they are vulnerable to grid faults. Grid codes mandate DFIGs to employ a sort of fault ride-through (FRT) technique during faults. Fault current limiters (FCLs) always help to augment the FRT capability of DFIGs and a non-linear controller boosts their performances. In this study, a non-linear auto-regressive moving average-L2 (NARMA-L2) controller-based bridge-type flux coupling non-superconducting FCL (BFC-NSFCL) is proposed to enhance the FRT capability of the wind farm. The authors analysed the performance of the proposed NARMA-L2-based BFC-NSFCL (NL2-BFC-NSFCL) against that of the conventionally used series dynamic braking resistor (SDBR), bridge-type FCL (BFCL), and proportional–integral (PI) controller-based BFC-NSFCL (PI-BFC-NSFCL). They tested the performance of the NL2-BFC-NSFCL through multiple temporary and permanent fault scenarios and carried out the mathematical and graphical analysis in MATLAB/Simulink platform. They found that the proposed NL2-BFC-NSFCL's performance surpasses the performances of the SDBR, the BFCL, and the PI-BFC-NSFCL. Moreover, the NL2-BFC-NSFCL has faster system recovery capability after the occurrence of any fault than other competitors.",
   link: "https://doi.org/10.1049/iet-gtd.2019.1917"
   },
@@ -27,7 +27,7 @@ export const publications = [
   authors: "Md. Rashidul Islam, Md Arafat Hossain, Jakir Hasan, Tushar Kanti Roy, Mohammad Ashraf Hossain Sadi",
   journal: "International Journal of Electrical Power & Energy Systems, Vol. 142, Part A",
   year: "2022",
-  citations: 0,
+  logo: "elsevier-logo.png",
   abstract: "This paper proposes a double-integral sliding mode controller (DISMC) based bridge-type flux-coupling non-superconducting fault current limiter (BFC-NSFCL) to enhance the fault ride-through (FRT) capability of a DFIG-based wind farm connected to a multi-machine power system. At first, a complete modeling of the BFC-NSFCL is derived to understand its behavior during the normal and fault period more accurately. Then, the DISMC is designed based on that dynamic model obeying the double-integral theory, along with the single-integral sliding mode controller (SISMC) and non-integral sliding mode controller (NISMC) for comparison purpose. Finally, the performance of the DISMC in controlling the BFC-NSFCL has been analyzed and verified by comparing with that of the SISMC and the NISMC. The DISMC removes the chattering problems induced by the traditional SMCs and improves the transient performance by reducing the overshoot and steady-state error by implementing double-integral action. All the graphical and mathematical analyzes favor the DISMC based BFC-NSFCL under symmetrical and unsymmetrical fault (both temporary and permanent) scenarios.",
   link: "https://doi.org/10.1016/j.ijepes.2022.108271"
   },  
