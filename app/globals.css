@@ -12,22 +12,6 @@ html {
   background-image: linear-gradient(to bottom right, #0f172a, #1e293b, #78350f);
 }
 
-/* Hero portrait: background removed, bottom edge fades into the page */
-.hero-photo {
-  -webkit-mask-image:
-    linear-gradient(to bottom, #000 60%, transparent 98%),
-    linear-gradient(to right, transparent, #000 16%, #000 84%, transparent);
-  -webkit-mask-composite: source-in;
-  mask-image:
-    linear-gradient(to bottom, #000 60%, transparent 98%),
-    linear-gradient(to right, transparent, #000 16%, #000 84%, transparent);
-  mask-composite: intersect;
-}
-.dark .hero-photo {
-  /* slight warm, dimmed tone to sit inside the slate-to-amber gradient */
-  filter: brightness(0.92) sepia(0.08);
-}
-
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
