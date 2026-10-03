@@ -28,14 +28,27 @@ export function HeroSection() {
             {profile.email && <ButtonLink href={`mailto:${profile.email}`}>Email me</ButtonLink>}
           </div>
         </div>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={profile.photo}
-          alt={`Portrait of ${profile.name}`}
-          width={600}
-          height={600}
-          className="order-first h-32 w-32 rounded-full object-cover shadow-lg ring-1 ring-border dark:ring-4 dark:ring-white/10 md:order-none md:h-64 md:w-64"
-        />
+        <div className="order-first md:order-none">
+          {/* Light mode: framed photo */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={profile.photo}
+            alt={`Portrait of ${profile.name}`}
+            width={640}
+            height={800}
+            className="aspect-[4/5] w-44 rounded-2xl object-cover shadow-xl sm:w-52 md:w-72 lg:w-80 dark:hidden"
+          />
+          {/* Dark mode: navy-toned copy that fades into the page (see .hero-photo in globals.css) */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={profile.photoDark}
+            alt={`Portrait of ${profile.name}`}
+            width={640}
+            height={800}
+            loading="lazy"
+            className="hero-photo hidden aspect-[4/5] w-44 object-cover sm:w-52 md:w-72 lg:w-80 dark:block"
+          />
+        </div>
       </div>
     </section>
   )
