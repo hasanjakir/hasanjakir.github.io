@@ -12,7 +12,8 @@ const config: Config = {
   	extend: {
   		fontFamily: {
   			sans: ['var(--font-sans)', 'system-ui', 'sans-serif'],
-  			serif: ['var(--font-serif)', 'Georgia', 'serif']
+  			serif: ['var(--font-serif)', 'Georgia', 'serif'],
+  			display: ['var(--font-display)', 'system-ui', 'sans-serif']
   		},
   		colors: {
   			background: 'hsl(var(--background) / <alpha-value>)',

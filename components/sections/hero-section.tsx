@@ -7,7 +7,7 @@ export function HeroSection() {
       <div className="mx-auto grid max-w-5xl items-center gap-8 px-4 sm:px-5 md:grid-cols-[1fr_auto] md:gap-14">
         <div>
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.08em] text-primary">{profile.role}</p>
-          <h1 className="mb-4 font-serif text-5xl font-bold uppercase tracking-wide sm:text-6xl">{profile.name}</h1>
+          <h1 className="mb-4 font-display text-[clamp(1.75rem,8.4vw,3.4rem)] font-bold uppercase leading-tight tracking-[0.14em]">{profile.name}</h1>
           <p className="text-lg font-medium">{profile.lab}</p>
           <p className="mb-4 text-muted-foreground">
             {profile.address} · Advisor: {profile.advisor}
