@@ -34,7 +34,7 @@ export function HeroSection() {
           src={profile.photo}
           alt={`Portrait of ${profile.name}`}
           width={640}
-          height={846}
+          height={786}
           className="hero-photo order-first mx-auto -mb-4 w-56 sm:w-64 md:order-none md:-my-8 md:w-80 lg:w-[22rem]"
         />
       </div>
