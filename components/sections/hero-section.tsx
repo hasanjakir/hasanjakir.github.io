@@ -8,10 +8,9 @@ export function HeroSection() {
         <div>
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.08em] text-primary">{profile.role}</p>
           <h1 className="mb-4 font-serif text-5xl font-bold tracking-tight sm:text-6xl">{profile.name}</h1>
-          <p className="mb-4 text-lg font-medium">
-            {profile.lab}
-            <br />
-            {profile.university} · Advisor: {profile.advisor}
+          <p className="text-lg font-medium">{profile.lab}</p>
+          <p className="mb-4 text-muted-foreground">
+            {profile.address} · Advisor: {profile.advisor}
           </p>
           <p className="max-w-[58ch] text-muted-foreground">{profile.summary}</p>
           <div className="mt-7 flex flex-wrap gap-3">
@@ -35,7 +34,7 @@ export function HeroSection() {
           alt={`Portrait of ${profile.name}`}
           width={220}
           height={220}
-          className="order-first h-28 w-28 rounded-full border border-border object-cover shadow-sm md:order-none md:h-56 md:w-56"
+          className="order-first h-28 w-28 rounded-full border border-border dark:border-white/10 object-cover shadow-sm md:order-none md:h-56 md:w-56"
         />
       </div>
     </section>

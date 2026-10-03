@@ -173,6 +173,7 @@ export const profile = {
   lab: "Spellman High Voltage Power Electronics Lab",
   university: "Stony Brook University",
   advisor: "Prof. Fang Luo",
+  address: "Suffolk Hall, Stony Brook University",
   summary:
     "I work on power electronics, building on five years of industry experience designing permanent-magnet motors and their electronic drives, and earlier research on fault current limiters for grid resilience.",
   photo: "/images/profile.jpg",
@@ -213,10 +214,10 @@ export const researchAreas = [
 
 export const education = [
   {
-    degree: "Ph.D., Electrical and Computer Engineering",
+    degree: "PhD in Electrical Engineering",
     institution: "Stony Brook University, New York",
     year: "Aug 2026 – Present",
-    description: "Spellman High Voltage Power Electronics Lab · Advisor: Prof. Fang Luo",
+    description: "Spellman High Voltage Power Electronics Lab, Suffolk Hall · Advisor: Prof. Fang Luo",
   },
   {
     degree: "B.Sc. in Electrical and Electronic Engineering",

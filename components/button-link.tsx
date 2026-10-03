@@ -2,7 +2,7 @@ import Link from "next/link"
 
 const styles = {
   primary: "bg-primary text-primary-foreground hover:bg-primary/90",
-  secondary: "border border-border bg-card text-foreground hover:border-muted-foreground",
+  secondary: "border border-border dark:border-white/10 bg-card dark:bg-white/5 text-foreground hover:border-muted-foreground",
 }
 
 interface ButtonLinkProps {

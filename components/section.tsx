@@ -9,7 +9,7 @@ interface SectionProps {
 
 export function Section({ id, title, alt, action, className = "", children }: SectionProps) {
   return (
-    <section id={id} className={`py-14 sm:py-[4.5rem] ${alt ? "bg-muted" : ""} ${className}`}>
+    <section id={id} className={`py-14 sm:py-[4.5rem] ${alt ? "bg-muted dark:bg-black/10" : ""} ${className}`}>
       <div className="mx-auto max-w-5xl px-4 sm:px-5">
         {title && (
           <div className="mb-8 flex flex-wrap items-baseline justify-between gap-4">
@@ -25,7 +25,7 @@ export function Section({ id, title, alt, action, className = "", children }: Se
 
 export function Card({ className = "", children }: { className?: string; children: React.ReactNode }) {
   return (
-    <div className={`rounded-xl border border-border bg-card p-5 shadow-sm sm:p-6 ${className}`}>{children}</div>
+    <div className={`rounded-xl border border-border dark:border-white/10 bg-card dark:bg-white/5 p-5 shadow-sm sm:p-6 ${className}`}>{children}</div>
   )
 }
 
@@ -38,7 +38,7 @@ export function Tags({ items, size = "md" }: { items: string[]; size?: "sm" | "m
           className={
             size === "md"
               ? "rounded-lg bg-primary/10 px-3 py-1 text-sm font-semibold text-primary"
-              : "rounded-md bg-muted px-2.5 py-1 text-xs font-medium text-muted-foreground"
+              : "rounded-md bg-muted dark:bg-white/10 px-2.5 py-1 text-xs font-medium text-muted-foreground"
           }
         >
           {item}

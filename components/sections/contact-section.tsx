@@ -1,3 +1,4 @@
+import { MapPin } from "lucide-react"
 import { ButtonLink } from "@/components/button-link"
 import { Section } from "@/components/section"
 import { SocialIcons } from "@/components/social-icons"
@@ -22,6 +23,14 @@ export function ContactSection() {
           </ButtonLink>
         </div>
         <SocialIcons />
+        <address className="mt-8 flex items-start justify-center gap-2 text-sm not-italic text-muted-foreground">
+          <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+          <span>
+            {profile.lab}
+            <br />
+            {profile.address}
+          </span>
+        </address>
       </div>
     </Section>
   )

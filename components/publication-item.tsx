@@ -33,7 +33,7 @@ export function PublicationItem({ pub }: { pub: Publication }) {
   const [open, setOpen] = useState(false)
 
   return (
-    <li className="grid gap-1.5 rounded-xl border border-border bg-card p-5 shadow-sm sm:grid-cols-[4rem_1fr] sm:gap-5 sm:p-6">
+    <li className="grid gap-1.5 rounded-xl border border-border dark:border-white/10 bg-card dark:bg-white/5 p-5 shadow-sm sm:grid-cols-[4rem_1fr] sm:gap-5 sm:p-6">
       <span className="font-bold tabular-nums text-primary">{pub.year}</span>
       <div>
         <h3 className="mb-2 font-semibold leading-snug">{pub.title}</h3>
@@ -67,7 +67,7 @@ export function PublicationItem({ pub }: { pub: Publication }) {
           </div>
         )}
         {open && pub.abstract && (
-          <p className="mt-3 border-t border-border pt-3 text-sm text-muted-foreground">{pub.abstract}</p>
+          <p className="mt-3 border-t border-border dark:border-white/10 pt-3 text-sm text-muted-foreground">{pub.abstract}</p>
         )}
       </div>
     </li>

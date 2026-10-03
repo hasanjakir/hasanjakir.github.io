@@ -7,6 +7,11 @@ html {
   scroll-padding-top: 72px;
 }
 
+/* Dark mode: the original slate-to-amber gradient across the whole page */
+.dark body {
+  background-image: linear-gradient(to bottom right, #0f172a, #1e293b, #78350f);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
@@ -54,24 +59,24 @@ html {
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
   .dark {
-    --background: 216 22% 7%;
+    --background: 222 47% 11%;
     --foreground: 36 7% 90%;
-    --card: 216 22% 12%;
+    --card: 217 33% 17%;
     --card-foreground: 36 7% 90%;
-    --popover: 216 22% 12%;
+    --popover: 222 47% 11%;
     --popover-foreground: 36 7% 90%;
     --primary: 27 96% 61%;
     --primary-foreground: 24 10% 10%;
-    --secondary: 217 22% 10%;
+    --secondary: 217 33% 17%;
     --secondary-foreground: 36 7% 90%;
-    --muted: 217 22% 10%;
+    --muted: 217 33% 17%;
     --muted-foreground: 38 3% 62%;
-    --accent: 217 19% 18%;
+    --accent: 217 33% 17%;
     --accent-foreground: 36 7% 90%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 98%;
-    --border: 217 19% 18%;
-    --input: 217 19% 18%;
+    --border: 215 25% 27%;
+    --input: 215 25% 27%;
     --ring: 27 96% 61%;
     --chart-1: 220 70% 50%;
     --chart-2: 160 60% 45%;

@@ -40,7 +40,7 @@ export function SiteHeader() {
   }, [])
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-background/85 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-border dark:border-white/10 bg-background/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-5xl items-center gap-6 px-4 sm:px-5">
         <Link href="/" className="font-bold tracking-tight text-foreground">
           {profile.name}
@@ -51,7 +51,7 @@ export function SiteHeader() {
           aria-label="Primary"
           className={`${
             open ? "flex" : "hidden"
-          } absolute inset-x-0 top-16 flex-col border-b border-border bg-background px-4 pb-4 pt-2 md:static md:ml-auto md:flex md:flex-row md:gap-1 md:border-0 md:bg-transparent md:p-0`}
+          } absolute inset-x-0 top-16 flex-col border-b border-border dark:border-white/10 bg-background px-4 pb-4 pt-2 md:static md:ml-auto md:flex md:flex-row md:gap-1 md:border-0 md:bg-transparent md:p-0`}
         >
           {navigationItems.map((item) => (
             <Link
@@ -60,8 +60,8 @@ export function SiteHeader() {
               onClick={() => setOpen(false)}
               className={`rounded-lg px-3 py-3 text-base font-medium transition-colors md:py-1.5 md:text-sm ${
                 active === item.id
-                  ? "bg-muted text-foreground"
-                  : "text-muted-foreground hover:bg-muted hover:text-foreground"
+                  ? "bg-muted dark:bg-white/10 text-foreground"
+                  : "text-muted-foreground hover:bg-muted dark:hover:bg-white/10 hover:text-foreground"
               }`}
             >
               {item.label}
@@ -74,7 +74,7 @@ export function SiteHeader() {
           <button
             type="button"
             onClick={() => setOpen((o) => !o)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-card text-foreground md:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-border dark:border-white/10 bg-card dark:bg-white/5 text-foreground md:hidden"
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
             aria-controls="site-nav"
