@@ -29,15 +29,21 @@ export function HeroSection() {
           </div>
         </div>
         <div className="order-first md:order-none">
-          {/* Light mode: framed photo */}
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={profile.photo}
-            alt={`Portrait of ${profile.name}`}
-            width={640}
-            height={800}
-            className="aspect-[4/5] w-44 rounded-2xl object-cover shadow-xl sm:w-52 md:w-72 lg:w-80 dark:hidden"
-          />
+          {/* Light mode: cut-out portrait in front of a soft tinted circle; the head rises above it.
+              The bottom corners are rounded to the circle's radius so the jacket ends along its curve. */}
+          <div className="relative aspect-[4/5] w-48 sm:w-56 md:w-72 lg:w-80 dark:hidden">
+            <div className="absolute inset-x-0 bottom-0 aspect-square rounded-full bg-gradient-to-br from-primary/20 via-primary/10 to-muted" />
+            <div className="absolute inset-0 overflow-hidden [border-radius:0_0_50%_50%/0_0_40%_40%]">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={profile.photoCutout}
+                alt={`Portrait of ${profile.name}`}
+                width={640}
+                height={800}
+                className="h-full w-full object-cover"
+              />
+            </div>
+          </div>
           {/* Dark mode: navy-toned copy that fades into the page (see .hero-photo in globals.css) */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img

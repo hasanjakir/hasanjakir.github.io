@@ -14,7 +14,17 @@ export function NewsSection() {
               className="grid gap-0.5 border-b border-border dark:border-white/10 py-3 text-[0.97rem] sm:grid-cols-[6rem_1fr] sm:gap-4"
             >
               <span className="font-semibold tabular-nums text-primary">{item.date}</span>
-              <span>{item.text}</span>
+              <span>
+                {item.text}
+                {item.link && (
+                  <>
+                    {" "}
+                    <a href={item.link} target="_blank" rel="noopener noreferrer" className="font-semibold text-primary hover:underline">
+                      Read paper →
+                    </a>
+                  </>
+                )}
+              </span>
             </li>
           ))}
         </ul>
