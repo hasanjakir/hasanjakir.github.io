@@ -29,8 +29,9 @@ function Authors({ authors }: { authors: string }) {
   )
 }
 
-export function PublicationItem({ pub }: { pub: Publication }) {
-  const [open, setOpen] = useState(false)
+export function PublicationItem({ pub, showAbstract = false }: { pub: Publication; showAbstract?: boolean }) {
+  // On the full publications page the abstract is always shown; elsewhere it's behind a toggle
+  const [open, setOpen] = useState(showAbstract)
 
   return (
     <li className="grid gap-1.5 rounded-xl border border-border dark:border-white/10 bg-card dark:bg-white/5 p-5 shadow-sm sm:grid-cols-[4rem_1fr] sm:gap-5 sm:p-6">
@@ -44,7 +45,7 @@ export function PublicationItem({ pub }: { pub: Publication }) {
 
         {(pub.abstract || pub.link) && (
           <div className="mt-3 flex flex-wrap gap-4 text-sm font-semibold">
-            {pub.abstract && (
+            {pub.abstract && !showAbstract && (
               <button
                 type="button"
                 onClick={() => setOpen((o) => !o)}
@@ -67,7 +68,9 @@ export function PublicationItem({ pub }: { pub: Publication }) {
           </div>
         )}
         {open && pub.abstract && (
-          <p className="mt-3 border-t border-border dark:border-white/10 pt-3 text-sm text-muted-foreground">{pub.abstract}</p>
+          <p className="mt-3 border-t border-border dark:border-white/10 pt-3 text-sm leading-relaxed text-muted-foreground">
+            {pub.abstract}
+          </p>
         )}
       </div>
     </li>

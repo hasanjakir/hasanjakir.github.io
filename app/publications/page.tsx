@@ -33,7 +33,7 @@ export default function PublicationsPage() {
       <Section id="journals" title="Journal articles">
         <ol className="grid gap-4">
           {journals.map((pub) => (
-            <PublicationItem key={pub.title} pub={pub} />
+            <PublicationItem key={pub.title} pub={pub} showAbstract />
           ))}
         </ol>
       </Section>
@@ -41,7 +41,7 @@ export default function PublicationsPage() {
       <Section id="conferences" title="Conference papers" alt>
         <ol className="grid gap-4">
           {conferences.map((pub) => (
-            <PublicationItem key={pub.title} pub={pub} />
+            <PublicationItem key={pub.title} pub={pub} showAbstract />
           ))}
         </ol>
       </Section>
