@@ -4,7 +4,7 @@ import { profile } from "@/data/portfolio-data"
 export function HeroSection() {
   return (
     <section id="top" className="pb-10 pt-12 sm:pb-16 sm:pt-20">
-      <div className="mx-auto grid max-w-5xl items-center gap-8 px-4 sm:px-5 md:grid-cols-[1fr_auto] md:gap-8">
+      <div className="mx-auto grid max-w-5xl items-center gap-8 px-4 sm:px-5 md:grid-cols-[1fr_auto] md:gap-14">
         <div>
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.08em] text-primary">{profile.role}</p>
           <h1 className="mb-4 font-serif text-5xl font-bold tracking-tight sm:text-6xl">{profile.name}</h1>
@@ -28,15 +28,27 @@ export function HeroSection() {
             {profile.email && <ButtonLink href={`mailto:${profile.email}`}>Email me</ButtonLink>}
           </div>
         </div>
-        {/* Cut-out portrait that sits directly on the page (see .hero-photo in globals.css) */}
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={profile.photo}
-          alt={`Portrait of ${profile.name}`}
-          width={640}
-          height={786}
-          className="hero-photo order-first mx-auto -mb-4 w-56 sm:w-64 md:order-none md:-my-8 md:w-80 lg:w-[22rem]"
-        />
+        <div className="order-first md:order-none">
+          {/* Light mode: framed photo */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={profile.photo}
+            alt={`Portrait of ${profile.name}`}
+            width={640}
+            height={800}
+            className="aspect-[4/5] w-44 rounded-2xl object-cover shadow-xl sm:w-52 md:w-72 lg:w-80 dark:hidden"
+          />
+          {/* Dark mode: navy-toned copy that fades into the page (see .hero-photo in globals.css) */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={profile.photoDark}
+            alt={`Portrait of ${profile.name}`}
+            width={640}
+            height={800}
+            loading="lazy"
+            className="hero-photo hidden aspect-[4/5] w-44 object-cover sm:w-52 md:w-72 lg:w-80 dark:block"
+          />
+        </div>
       </div>
     </section>
   )
