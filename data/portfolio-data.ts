@@ -176,7 +176,8 @@ export const profile = {
   address: "Suffolk Hall, Stony Brook University",
   summary:
     "I work on power electronics, building on five years of industry experience designing permanent-magnet motors and their electronic drives, and earlier research on fault current limiters for grid resilience.",
-  photo: "/images/profile.jpg",
+  photo: "/images/profile.jpg", // original; also used for link previews
+  photoLight: "/images/profile-light.jpg", // studio background swapped for the light page colour
   photoDark: "/images/profile-dark.jpg", // same photo, blacks tinted to match the dark-mode background
   email: "", // add your email to show "Email me" / "Send email" buttons
   cv: "", // e.g. "/cv.pdf" — add the file to /public to show a "Download CV" button

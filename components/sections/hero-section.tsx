@@ -29,14 +29,14 @@ export function HeroSection() {
           </div>
         </div>
         <div className="order-first md:order-none">
-          {/* Light mode: framed photo */}
+          {/* Light mode: photo with a page-coloured background in a rounded frame */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={profile.photo}
+            src={profile.photoLight}
             alt={`Portrait of ${profile.name}`}
             width={640}
             height={800}
-            className="aspect-[4/5] w-44 rounded-2xl object-cover shadow-xl sm:w-52 md:w-72 lg:w-80 dark:hidden"
+            className="aspect-[4/5] w-44 rounded-3xl object-cover shadow-xl ring-1 ring-border sm:w-52 md:w-72 lg:w-80 dark:hidden"
           />
           {/* Dark mode: navy-toned copy that fades into the page (see .hero-photo in globals.css) */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
