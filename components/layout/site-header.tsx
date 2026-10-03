@@ -42,7 +42,9 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-border dark:border-white/10 bg-background/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-5xl items-center gap-6 px-4 sm:px-5">
-        <Link href="/" className="font-bold tracking-tight text-foreground">
+        <Link href="/" className="flex items-center gap-2.5 font-bold uppercase tracking-wider text-foreground">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={profile.avatar} alt="" width={32} height={32} className="h-8 w-8 rounded-full ring-1 ring-border dark:ring-white/20" />
           {profile.name}
         </Link>
 
