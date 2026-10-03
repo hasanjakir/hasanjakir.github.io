@@ -12,6 +12,16 @@ html {
   background-image: linear-gradient(to bottom right, #0f172a, #1e293b, #78350f);
 }
 
+/* Hero portrait: background removed, bottom edge fades into the page */
+.hero-photo {
+  -webkit-mask-image: linear-gradient(to bottom, #000 62%, transparent 98%);
+  mask-image: linear-gradient(to bottom, #000 62%, transparent 98%);
+}
+.dark .hero-photo {
+  /* slight warm, dimmed tone to sit inside the slate-to-amber gradient */
+  filter: brightness(0.92) sepia(0.08);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }

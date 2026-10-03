@@ -4,7 +4,7 @@ import { profile } from "@/data/portfolio-data"
 export function HeroSection() {
   return (
     <section id="top" className="pb-10 pt-12 sm:pb-16 sm:pt-20">
-      <div className="mx-auto grid max-w-5xl items-center gap-8 px-4 sm:px-5 md:grid-cols-[1fr_auto] md:gap-14">
+      <div className="mx-auto grid max-w-5xl items-center gap-8 px-4 sm:px-5 md:grid-cols-[1fr_auto] md:gap-8">
         <div>
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.08em] text-primary">{profile.role}</p>
           <h1 className="mb-4 font-serif text-5xl font-bold tracking-tight sm:text-6xl">{profile.name}</h1>
@@ -28,13 +28,14 @@ export function HeroSection() {
             {profile.email && <ButtonLink href={`mailto:${profile.email}`}>Email me</ButtonLink>}
           </div>
         </div>
+        {/* Cut-out portrait that sits directly on the page (see .hero-photo in globals.css) */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={profile.photo}
           alt={`Portrait of ${profile.name}`}
-          width={220}
-          height={220}
-          className="order-first h-28 w-28 rounded-full border border-border dark:border-white/10 object-cover shadow-sm md:order-none md:h-56 md:w-56"
+          width={640}
+          height={846}
+          className="hero-photo order-first mx-auto -mb-4 w-56 sm:w-64 md:order-none md:-my-8 md:w-80 lg:w-[22rem]"
         />
       </div>
     </section>
