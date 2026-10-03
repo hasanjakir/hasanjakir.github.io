@@ -193,6 +193,11 @@ export const news = [
     text: "H-bridge fault current limiter paper published in Applied Research.",
   },
   {
+    date: "2021",
+    text: "First-author paper on a capacitive bridge-type superconducting fault current limiter published in IEEE Transactions on Applied Superconductivity.",
+    link: "https://doi.org/10.1109/TASC.2021.3094422",
+  },
+  {
     date: "Aug 2021",
     text: "Joined Walton Hi-Tech Industries as an R&D Engineer in motor and drive design.",
   },
@@ -200,9 +205,9 @@ export const news = [
 
 export const research = {
   current:
-    "At Stony Brook I'm working mainly on power electronics in the Spellman High Voltage Power Electronics Lab. My industry background in PMSM design, drive hardware and firmware, and lab validation shapes how I approach converter design: practical, cost-aware and tested on real hardware.",
+    "At Stony Brook, I work mainly on power electronics in the Spellman High Voltage Power Electronics Lab. My industry background in PMSM design, drive hardware and firmware, and lab validation shapes my approach to converter design, which I aim to keep practical, cost-aware and tested on real hardware.",
   previous:
-    "My earlier research focused on making power grids more resilient through hardware-based and intelligent control. Using MATLAB/Simulink, I developed fault current limiters (FCLs) coordinated with nonlinear, adaptive and hybrid control schemes, improving transient response, fault ride-through capability and harmonic distortion over traditional methods. This work led to 16+ peer-reviewed publications and international conference presentations.",
+    "My earlier research focused on making power grids more resilient through hardware-based and intelligent control. Using MATLAB/Simulink, I developed fault current limiters (FCLs) coordinated with nonlinear, adaptive and hybrid control schemes. Compared with conventional methods, these designs improved transient response and fault ride-through capability and reduced harmonic distortion. This work resulted in more than 16 peer-reviewed publications and presentations at international conferences.",
 }
 
 export const researchAreas = [
