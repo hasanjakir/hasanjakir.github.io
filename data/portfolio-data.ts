@@ -167,93 +167,119 @@ export const publications = [
   }
 ];
 
+export const profile = {
+  name: "Jakir Hasan",
+  role: "PhD Student · Power Electronics",
+  lab: "Spellman High Voltage Power Electronics Lab",
+  university: "Stony Brook University",
+  advisor: "Prof. Fang Luo",
+  address: "Suffolk Hall, Stony Brook University",
+  summary:
+    "I work on power electronics, building on five years of industry experience designing permanent-magnet motors and their electronic drives, and earlier research on fault current limiters for grid resilience.",
+  photo: "/images/profile.webp", // background removed; profile.jpg is used for link previews
+  email: "", // add your email to show "Email me" / "Send email" buttons
+  cv: "", // e.g. "/cv.pdf" — add the file to /public to show a "Download CV" button
+  scholar: "https://scholar.google.com/citations?user=5R9jesAAAAAJ&hl=en",
+}
+
+export const news = [
+  {
+    date: "Aug 2026",
+    text: "Started my PhD at the Spellman High Voltage Power Electronics Lab, Stony Brook University, under Prof. Fang Luo.",
+  },
+  {
+    date: "2024",
+    text: "H-bridge fault current limiter paper published in Applied Research.",
+  },
+  {
+    date: "Aug 2021",
+    text: "Joined Walton Hi-Tech Industries as an R&D Engineer in motor and drive design.",
+  },
+]
+
+export const research = {
+  current:
+    "At Stony Brook I'm working mainly on power electronics in the Spellman High Voltage Power Electronics Lab. My industry background in PMSM design, drive hardware and firmware, and lab validation shapes how I approach converter design: practical, cost-aware and tested on real hardware.",
+  previous:
+    "My earlier research focused on making power grids more resilient through hardware-based and intelligent control. Using MATLAB/Simulink, I developed fault current limiters (FCLs) coordinated with nonlinear, adaptive and hybrid control schemes, improving transient response, fault ride-through capability and harmonic distortion over traditional methods. This work led to 16+ peer-reviewed publications and international conference presentations.",
+}
+
 export const researchAreas = [
-  "Power Systems Transient Stability",
   "Power Electronics",
-  "Electric Machine Design",
   "Motor Drive Systems",
+  "Electric Machine Design",
+  "Power System Transient Stability",
+  "Fault Current Limiters",
 ];
 
 export const education = [
   {
+    degree: "PhD in Electrical Engineering",
+    institution: "Stony Brook University, New York",
+    year: "Aug 2026 – Present",
+    description: "Spellman High Voltage Power Electronics Lab, Suffolk Hall · Advisor: Prof. Fang Luo",
+  },
+  {
     degree: "B.Sc. in Electrical and Electronic Engineering",
-    institution: "Rajshahi University of Engineering & Technology",
-    year: "January 2015 - September 2019",
-    description: "Completed 160 credits with a CGPA of 3.62/4.00 (14th in the class)",
-    thesis: true,
-    thesisLink: "https://yourdomain.com/thesis-wind.pdf",
-    logo: "ruet-logo.png"
+    institution: "Rajshahi University of Engineering & Technology (RUET)",
+    year: "Jan 2015 – Sep 2019",
+    description: "CGPA 3.62 / 4.00 · Ranked 14th in class",
+    thesisLink: "/thesis.pdf",
+    logo: "/ruet-logo.png",
   },
 ];
 
 export const work = [
   {
-    designation: "Research and Innovation Engineer",
-    industry: "Walton Hi-Tech Industries PLC.",
-    year: "August 2021 - Present",
-    description: "Worked as RnI Professional",
-    logo: "walton-logo.png"
-  },
-];
-
-export const metrics = [
-  { value: "252", label: "Total Citations", key: "citations" },
-  { value: "249", label: "Since 2020", key: "recent" },
-  { value: "10", label: "h-index", key: "hindex" },
-  { value: "10", label: "i10-index", key: "i10index" },
-];
-
-export const accomplishments = [
-  {
-    title: "Publications",
-    description:
-      "Published multiple high-impact research papers in IEEE journals and international conferences on renewable energy systems.",
-    icon: "book",
+    designation: "Graduate Researcher",
+    organization: "Spellman High Voltage Power Electronics Lab, Stony Brook University",
+    year: "Aug 2026 – Present",
+    bullets: ["PhD research in power electronics under Prof. Fang Luo."],
   },
   {
-    title: "Citations",
-    description:
-      "Research work has been cited over 225 times by international researchers, demonstrating significant impact in the field.",
-    icon: "citation",
-  },
-  {
-    title: "Academic Excellence",
-    description:
-      "Completed Ph.D. with distinction, contributing novel solutions to power system stability and renewable energy integration.",
-    icon: "graduation",
+    designation: "Research & Development Engineer, Motor and Drive Design",
+    organization: "Walton Hi-Tech Industries PLC",
+    year: "Aug 2021 – Aug 2026",
+    logo: "/walton-logo.png",
+    bullets: [
+      "Designed and optimized permanent magnet synchronous motors (PMSMs) and induction motors for refrigerator hermetic compressors, using FEA in ANSYS RMxprt, ANSYS Maxwell, Motor-CAD and SPEED to reach cost-effective designs with better thermal and harmonic performance.",
+      "Designed and optimized both the hardware (PCBA) and firmware of PMSM electronic drivers, improving control precision and operating efficiency in compressor applications.",
+      "Supervised validation and testing in the Electrical Lab with dynamometers, precision three-phase power analyzers, mixed-signal oscilloscopes and DAQ systems, including test automation and test data analysis, to ensure performance and regulatory compliance.",
+    ],
+    skills: ["ANSYS Maxwell", "Motor-CAD", "RMxprt", "SPEED", "PCBA design", "Embedded firmware"],
   },
 ];
 
 export const projects = [
   {
-    title: "Project Alpha",
-    description: "Developed a web application for task management using React and a Node.js backend.",
-    technologies: ["React", "Node.js", "Express", "MongoDB"],
-    //link: "https://www.example.com/project-alpha",
-    //image: "/images/project-alpha.png",
+    kicker: "Industry · Walton Hi-Tech",
+    title: "Low-cost, high-performance hermetic compressor",
+    description:
+      "Developing a new refrigerator compressor that costs less to build while matching the performance of top-tier products. Covers the full motor-drive system: PMSM design with FEA, drive electronics and firmware, and validation on the dynamometer.",
+    technologies: ["PMSM design", "FEA", "Motor drives", "Cost optimization"],
   },
   {
-    title: "Project Beta",
-    description: "Created a mobile app for fitness tracking with a focus on user-friendly UI.",
-    technologies: ["React Native", "Firebase", "Redux"],
-    //link: "https://www.example.com/project-beta",
-    //image: "/images/project-beta.png",
+    kicker: "Research · RUET",
+    title: "Fault current limiters for grid resilience",
+    description:
+      "Bridge-type superconducting and non-superconducting fault current limiters, coordinated with sliding-mode, NARMA-L2 and other nonlinear controllers, to protect wind (DFIG), PV and hybrid power systems during faults.",
+    technologies: ["MATLAB/Simulink", "Nonlinear control", "Renewable integration"],
   },
 ];
 
 export const navigationItems = [
-  { id: "overview", label: "OVERVIEW" },
-  { id: "research", label: "RESEARCH" },
-  { id: "education", label: "EDUCATION" },
-  { id: "work", label: "WORK" },
-  { id: "accomplishments", label: "ACCOMPLISHMENTS" },
-  { id: "contact", label: "CONTACT" },
+  { id: "research", label: "Research" },
+  { id: "publications", label: "Publications" },
+  { id: "experience", label: "Experience" },
+  { id: "projects", label: "Projects" },
+  { id: "education", label: "Education" },
+  { id: "contact", label: "Contact" },
 ];
 
 export const socialLinks = [
-  { name: "GoogleScholar", href: "https://scholar.google.com/citations?user=5R9jesAAAAAJ&hl=en", icon: "scholar" },
+  { name: "Google Scholar", href: "https://scholar.google.com/citations?user=5R9jesAAAAAJ&hl=en", icon: "scholar" },
   { name: "ResearchGate", href: "https://www.researchgate.net/profile/Jakir-Hasan", icon: "rg" },
   { name: "LinkedIn", href: "https://www.linkedin.com/in/hasanjakir", icon: "linkedin" },
-  { name: "Facebook", href: "https://facebook.com/ShyPsy", icon: "facebook" },
   { name: "GitHub", href: "https://github.com/hasanjakir", icon: "github" },
+  { name: "Facebook", href: "https://facebook.com/ShyPsy", icon: "facebook" },
 ];
