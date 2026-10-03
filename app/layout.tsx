@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import { Inter, Source_Serif_4 } from "next/font/google"
+import { Inter, Montserrat, Source_Serif_4 } from "next/font/google"
 import { ThemeProvider } from "@/components/theme-provider"
 import { SiteHeader } from "@/components/layout/site-header"
 import { SiteFooter } from "@/components/layout/site-footer"
@@ -12,6 +12,9 @@ const sourceSerif = Source_Serif_4({
   variable: "--font-serif",
   display: "swap",
 })
+
+// Used for the name in the hero and header
+const montserrat = Montserrat({ subsets: ["latin"], weight: ["700"], variable: "--font-display", display: "swap" })
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://hasanjakir.com"),
@@ -33,7 +36,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning className={`${inter.variable} ${sourceSerif.variable}`}>
+    <html lang="en" suppressHydrationWarning className={`${inter.variable} ${sourceSerif.variable} ${montserrat.variable}`}>
       <body className="min-h-screen font-sans text-[16px] leading-relaxed antialiased sm:text-[17px]">
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false} disableTransitionOnChange>
           <a

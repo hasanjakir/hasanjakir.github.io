@@ -1,3 +1,4 @@
+import { LogoTile } from "@/components/logo-tile"
 import { Card, Section, Tags } from "@/components/section"
 import { work } from "@/data/portfolio-data"
 
@@ -11,15 +12,12 @@ export function ExperienceSection() {
               {job.year}
             </span>
             <Card>
-              <div className="flex items-start justify-between gap-4">
+              <div className="flex items-start gap-4">
+                {job.logo && <LogoTile src={job.logo} alt={`${job.organization} logo`} />}
                 <div>
                   <h3 className="mb-1 text-lg font-semibold leading-snug">{job.designation}</h3>
                   <p className="mb-3 font-medium text-muted-foreground">{job.organization}</p>
                 </div>
-                {job.logo && (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img src={job.logo} alt="" className="h-10 w-10 shrink-0 object-contain" />
-                )}
               </div>
               <ul className="grid list-disc gap-2 pl-5 text-muted-foreground marker:text-primary">
                 {job.bullets.map((b) => (

@@ -169,6 +169,7 @@ export const publications = [
 
 export const profile = {
   name: "Jakir Hasan",
+  avatar: "/images/avatar.png", // cartoon avatar shown next to the name in the header
   role: "PhD Student · Power Electronics",
   lab: "Spellman High Voltage Power Electronics Lab",
   university: "Stony Brook University",
@@ -225,6 +226,7 @@ export const education = [
     institution: "Stony Brook University, New York",
     year: "Aug 2026 – Present",
     description: "Spellman High Voltage Power Electronics Lab, Suffolk Hall · Advisor: Prof. Fang Luo",
+    logo: "/logos/stony-brook.png",
   },
   {
     degree: "B.Sc. in Electrical and Electronic Engineering",
@@ -232,7 +234,7 @@ export const education = [
     year: "Jan 2015 – Sep 2019",
     description: "CGPA 3.62 / 4.00 · Ranked 14th in class",
     thesisLink: "/thesis.pdf",
-    logo: "/ruet-logo.png",
+    logo: "/logos/ruet.png",
   },
 ];
 
@@ -241,6 +243,7 @@ export const work = [
     designation: "Graduate Researcher",
     organization: "Spellman High Voltage Power Electronics Lab, Stony Brook University",
     year: "Aug 2026 – Present",
+    logo: "/logos/stony-brook.png",
     bullets: ["PhD research in power electronics under Prof. Fang Luo."],
   },
   {
