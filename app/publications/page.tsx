@@ -1,98 +1,50 @@
-"use client";
-
-import { publications } from "../../data/portfolio-data"
-
+import type { Metadata } from "next"
 import Link from "next/link"
+import { Section } from "@/components/section"
+import { PublicationItem } from "@/components/publication-item"
+import { publications } from "@/data/portfolio-data"
+
+export const metadata: Metadata = {
+  title: "Publications — Jakir Hasan",
+  description: "Peer-reviewed journal and conference papers by Jakir Hasan.",
+}
+
+const byYear = (a: { year: string }, b: { year: string }) => Number(b.year) - Number(a.year)
 
 export default function PublicationsPage() {
-  const journals = publications.filter((p) => p.type === "journal")
-  const conferences = publications.filter((p) => p.type === "conference")
+  const journals = publications.filter((p) => p.type === "journal").sort(byYear)
+  const conferences = publications.filter((p) => p.type === "conference").sort(byYear)
 
   return (
-<main className="min-h-screen text-white bg-[#0d1117]">
-  {/* Hero Header with Background Image */}
-  
-  <section
-    className="relative py-20 px-6 text-center bg-cover bg-center"
-    style={{
-      backgroundImage:
-        "url('/publication.png')",
-    }}
-  >
-    {/* Dark overlay */}
-    <div className="absolute inset-0 bg-[#010409]/90"></div>
-
-    {/* Text Content */}
-    <div className="relative z-10">
-      <h1 className="text-4xl md:text-5xl font-bold mb-4">My Research Publications</h1>
-      <p className="text-white/60 text-lg max-w-2xl mx-auto">
-        A curated list of my peer-reviewed journal and conference papers in the field of electrical power systems.
-      </p>
-    </div>
-  </section>
-
-      <div className="px-6 py-12 max-w-5xl mx-auto space-y-20">
-        {/* Journal Articles */}
-        <section>
-          <h2 className="text-2xl md:text-3xl font-semibold mb-6 border-b border-white/10 pb-2">📰 Journal Articles</h2>
-          <div className="space-y-8">
-            {journals.map((pub, index) => (
-              <div key={index} className="bg-white/5 rounded-xl p-6 border border-white/10 shadow-md">
-                <h3 className="text-xl md:text-2xl font-bold mb-2">{pub.title}</h3>
-                <p className="text-sm text-white/60 mt-1"dangerouslySetInnerHTML={{ __html: pub.authors }}></p>
-                <p className="text-white/50 text-sm mb-3">{pub.journal} • {pub.year}</p>
-                <p className="text-white/80 text-sm whitespace-pre-wrap">{pub.abstract || "No abstract available."}</p>
-                {pub.link && (
-                  <div className="mt-4">
-                    <a
-                      href={pub.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-block text-sm px-4 py-2 bg-white/10 hover:bg-white/20 text-white rounded-md transition"
-                    >
-                      Read Full Article →
-                    </a>
-                  </div>
-                )}
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* Conference Proceedings */}
-        <section>
-          <h2 className="text-2xl md:text-3xl font-semibold mb-6 border-b border-white/10 pb-2">🌫 Conference Proceedings</h2>
-          <div className="space-y-8">
-            {conferences.map((pub, index) => (
-              <div key={index} className="bg-white/5 rounded-xl p-6 border border-white/10 shadow-md">
-                <h3 className="text-xl md:text-2xl font-bold mb-2">{pub.title}</h3>
-                <p className="text-sm text-white/60 mt-1"dangerouslySetInnerHTML={{ __html: pub.authors }}></p>
-                <p className="text-white/50 text-sm mb-3">{pub.journal} • {pub.year}</p>
-                <p className="text-white/80 text-sm whitespace-pre-wrap">{pub.abstract || "No abstract available."}</p>
-                {pub.link && (
-                  <div className="mt-4">
-                    <a
-                      href={pub.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-block text-sm px-4 py-2 bg-white/10 hover:bg-white/20 text-white rounded-md transition"
-                    >
-                      Read Full Article →
-                    </a>
-                  </div>
-                )}
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* Back Home */}
-        <div className="text-center pt-10">
-          <Link href="/" className="text-white/50 hover:text-white underline text-sm">
-            ← Back to Home
+    <>
+      <section id="top" className="pb-2 pt-12 sm:pt-16">
+        <div className="mx-auto max-w-5xl px-4 sm:px-5">
+          <Link href="/" className="text-sm font-semibold text-primary hover:underline">
+            ← Home
           </Link>
+          <h1 className="mt-4 font-serif text-4xl font-bold tracking-tight sm:text-5xl">Publications</h1>
+          <p className="mt-3 max-w-2xl text-muted-foreground">
+            {journals.length} journal articles and {conferences.length} conference papers on power systems, fault
+            current limiters and renewable energy integration.
+          </p>
         </div>
-      </div>
-    </main>
+      </section>
+
+      <Section id="journals" title="Journal articles">
+        <ol className="grid gap-4">
+          {journals.map((pub) => (
+            <PublicationItem key={pub.title} pub={pub} />
+          ))}
+        </ol>
+      </Section>
+
+      <Section id="conferences" title="Conference papers" alt>
+        <ol className="grid gap-4">
+          {conferences.map((pub) => (
+            <PublicationItem key={pub.title} pub={pub} />
+          ))}
+        </ol>
+      </Section>
+    </>
   )
 }
