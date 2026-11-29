@@ -17,14 +17,14 @@ const sourceSerif = Source_Serif_4({
 const montserrat = Montserrat({ subsets: ["latin"], weight: ["700"], variable: "--font-display", display: "swap" })
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://hasanjakir.com"),
+  metadataBase: new URL("https://hasanjakir.github.io"),
   title: "Jakir Hasan — Power Electronics Researcher",
   description:
     "Jakir Hasan is a PhD student at the Spellman High Voltage Power Electronics Lab, Stony Brook University, working on power electronics, electric machines and motor drives.",
   openGraph: {
     title: "Jakir Hasan — Power Electronics Researcher",
     description: "PhD student at the Spellman High Voltage Power Electronics Lab, Stony Brook University.",
-    url: "https://hasanjakir.com",
+    url: "https://hasanjakir.github.io",
     type: "website",
     images: ["/images/profile.jpg"],
   },
